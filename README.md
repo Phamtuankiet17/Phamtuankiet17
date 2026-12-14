@@ -59,7 +59,7 @@ Data Engineer / Data Analytics student at **UTC** 🟠🔵🟢
 
 <p>
 <a href="https://github.com/Phamtuankiet17/CPP---DSA---FINAL-PROJECT"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Phamtuankiet17&repo=CPP---DSA---FINAL-PROJECT&theme=github_dark&bg_color=0d1117" width="32%" alt="CPP---DSA---FINAL-PROJECT" /></a>
-<a href="https://github.com/Phamtuankiet17/GNotch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Phamtuankiet17&repo=GNotch&theme=github_dark&bg_color=0d1117&description_lines_count=3" width="32%" alt="GNotch" /></a>
+<a href="https://github.com/Phamtuankiet17/GNotch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Phamtuankiet17&repo=GNotch&theme=github_dark&bg_color=0d1117&description_lines_count=3&v=2" width="32%" alt="GNotch" /></a>
 </p>
 
 
