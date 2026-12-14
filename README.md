@@ -68,7 +68,7 @@ Data Engineer / Data Analytics student at **UTC** 🟠🔵🟢
 <table width="100%">
 <tr>
 <td width="50%" align="center" valign="middle">
-<img src="https://streak-stats.vercel.app/?user=Phamtuankiet17&theme=github-dark-blue&hide_border=true&background=0D1117&card_width=420" alt="streak" />
+<img src="https://streak-stats.demolab.com/?user=Phamtuankiet17&theme=github-dark-blue&hide_border=true&background=0D1117&card_width=420" alt="streak" />
 </td>
 <td width="50%" align="center" valign="middle">
 <sub>Contributions in the last year</sub><br />
